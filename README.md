@@ -82,7 +82,7 @@ quality    150+
 
 ```bash
 # Clone the repo
-git clone https://github.com/<your-username>/clothing-reviews-topic-analysis.git
+git clone https://github.com/tahami04/Topic-Analysis-of-Clothing-Reviews-Topic-Analysis-with-Embeddings.git
 cd clothing-reviews-topic-analysis
 
 # Create environment (optional)
