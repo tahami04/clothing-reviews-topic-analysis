@@ -1,0 +1,23 @@
+# Python ignores
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Large files (vector DBs, zips, etc.)
+*.zip
+chroma_reviews_db/
+chroma_db/

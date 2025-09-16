@@ -1,0 +1,7 @@
+openai>=1.0.0
+pandas
+numpy
+scikit-learn
+matplotlib
+chromadb==0.4.17
+pysqlite3-binary==0.5.2
